@@ -1,0 +1,12 @@
+# Core pipeline (generation, contamination, scoring, mock eval) uses only the
+# Python standard library. The dependencies below are optional:
+
+# needed only to evaluate REAL models via scripts/run_eval.py --models
+anthropic>=0.40.0
+
+# needed only for the Inspect AI port: src/dfir_eval/inspect_port.py,
+# scripts/inspect_eval.py, tests/test_inspect_port.py
+inspect-ai>=0.3.0
+
+# needed only to run the test suite
+pytest>=8.0.0

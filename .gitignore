@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+.pytest_cache/
+# run artifacts: keep the dir, publish none of its contents
+results/*
+!results/.gitkeep
+logs/
+.DS_Store
+
+# local secrets
+.env
+.env.*
+*.key
+secrets.*

@@ -1,0 +1,14 @@
+[project]
+name = "dfir-contamination-eval"
+version = "0.1.0"
+description = "A contamination-controlled benchmark for DFIR investigation agents"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+models = ["anthropic>=0.40.0"]
+inspect = ["inspect-ai>=0.3.0"]
+dev = ["pytest>=8.0.0", "inspect-ai>=0.3.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
