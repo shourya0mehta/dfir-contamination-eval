@@ -51,12 +51,6 @@ The environment and harness are intentionally close in spirit to
 [Inspect AI](https://inspect.ai-safety-institute.org.uk/)'s Dataset / Solver /
 Scorer split, so the whole thing ports cleanly onto Inspect (see *Extending* below).
 
-**Scope, honestly stated.** This is a workshop-tier, self-contained research
-artifact, not a production benchmark. Incidents are synthetic (by design — it
-keeps ground truth deterministic and the repo runnable with zero data-handling
-risk). The contribution is the *method* — contamination-controlled scoring for
-DFIR agents — plus a working, auditable implementation of it.
-
 ---
 
 ## What's in the box
